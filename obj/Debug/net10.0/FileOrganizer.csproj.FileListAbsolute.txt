@@ -1,0 +1,14 @@
+C:\Users\ruhan\source\repos\FileOrganizer\bin\Debug\net10.0\FileOrganizer.exe
+C:\Users\ruhan\source\repos\FileOrganizer\bin\Debug\net10.0\FileOrganizer.deps.json
+C:\Users\ruhan\source\repos\FileOrganizer\bin\Debug\net10.0\FileOrganizer.runtimeconfig.json
+C:\Users\ruhan\source\repos\FileOrganizer\bin\Debug\net10.0\FileOrganizer.dll
+C:\Users\ruhan\source\repos\FileOrganizer\bin\Debug\net10.0\FileOrganizer.pdb
+C:\Users\ruhan\source\repos\FileOrganizer\obj\Debug\net10.0\FileOrganizer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ruhan\source\repos\FileOrganizer\obj\Debug\net10.0\FileOrganizer.AssemblyInfoInputs.cache
+C:\Users\ruhan\source\repos\FileOrganizer\obj\Debug\net10.0\FileOrganizer.AssemblyInfo.cs
+C:\Users\ruhan\source\repos\FileOrganizer\obj\Debug\net10.0\FileOrganizer.csproj.CoreCompileInputs.cache
+C:\Users\ruhan\source\repos\FileOrganizer\obj\Debug\net10.0\FileOrganizer.dll
+C:\Users\ruhan\source\repos\FileOrganizer\obj\Debug\net10.0\refint\FileOrganizer.dll
+C:\Users\ruhan\source\repos\FileOrganizer\obj\Debug\net10.0\FileOrganizer.pdb
+C:\Users\ruhan\source\repos\FileOrganizer\obj\Debug\net10.0\FileOrganizer.genruntimeconfig.cache
+C:\Users\ruhan\source\repos\FileOrganizer\obj\Debug\net10.0\ref\FileOrganizer.dll
